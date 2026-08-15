@@ -1,0 +1,14 @@
+{
+  "name": "cypress-calculator-demo",
+  "version": "1.0.0",
+  "description": "Simple calculator web app with Cypress E2E tests (Software Testing course assignment)",
+  "scripts": {
+    "start": "npx http-server -p 5500",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^15.20.1",
+    "http-server": "^14.1.1"
+  }
+}
