@@ -1,4 +1,4 @@
-# Cypress Calculator Demo
+# Cypress Calculator
 
 Small hands-on project for **Software Testing and Verification (01418474)**.
 Applies **Cypress** (E2E testing tool) to a simple calculator web app.
@@ -12,7 +12,7 @@ Applies **Cypress** (E2E testing tool) to a simple calculator web app.
 ## Project structure
 
 ```
-cypress-calculator-demo/
+cypress-calculator/
 ├── index.html                # calculator UI
 ├── style.css                  # calculator styling
 ├── script.js                   # calculator logic (vanilla JS, no framework)
